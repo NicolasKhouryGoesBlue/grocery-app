@@ -44,7 +44,7 @@ export default function GroceryList() {
       {/* Header */}
       <div style={{
         width: "100%",
-        background: "#2c2c2c",
+        background: "#0a1628",
         padding: "28px 24px 20px",
         textAlign: "center",
         boxShadow: "0 2px 12px rgba(0,0,0,0.15)",
@@ -62,7 +62,7 @@ export default function GroceryList() {
           color: "#f5f0e8",
           fontWeight: "normal",
           letterSpacing: "1px",
-        }}>Grocery List</div>
+        }}>Nicolas' Grocery List</div>
         {total > 0 && (
           <div style={{
             marginTop: "10px",
@@ -123,7 +123,7 @@ export default function GroceryList() {
           <button
             onClick={addItem}
             style={{
-              background: "#2c2c2c",
+              background: "#0a1628",
               color: "#f5f0e8",
               border: "none",
               padding: "14px 20px",
@@ -156,8 +156,8 @@ export default function GroceryList() {
               fontSize: "12px",
               letterSpacing: "0.5px",
               border: "1px solid",
-              borderColor: filter === f ? "#2c2c2c" : "#c8bfad",
-              background: filter === f ? "#2c2c2c" : "transparent",
+              borderColor: filter === f ? "#0a1628" : "#c8bfad",
+              background: filter === f ? "#0a1628" : "transparent",
               color: filter === f ? "#f5f0e8" : "#8a7f72",
               cursor: "pointer",
               borderRadius: "2px",
